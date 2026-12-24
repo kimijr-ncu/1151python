@@ -1,0 +1,24 @@
+台南美食大富翁　Windows 執行方式
+
+1. 安裝 Python 3.10 或更新版本。
+   請用 python.org 的 Windows 安裝程式，並保留預設的 Tcl/Tk。
+   這樣才有 tkinter 視窗。
+
+2. 開啟「命令提示字元」或 PowerShell。
+
+3. 進入這個資料夾，例如：
+   cd /d D:\vscode\python程式設計
+
+4. 啟動遊戲（擇一）：
+   python main.py
+   py -3 main.py
+
+5. 不需要安裝 requirements.txt 裡的套件。
+   該檔只是說明本遊戲沒有外部套件。
+
+6. 看到主畫面後：
+   - 「開始遊戲」進入棋盤。回到主畫面再按一次，會接著玩，不會清掉護照。
+   - 「遊戲規則」可看完整說明。
+   - 「重新開始」才會清空點數與收藏。
+
+若出現 No module named tkinter，請改裝官方 Python，不要只用精簡版或未含 Tcl/Tk 的環境。

@@ -1,0 +1,281 @@
+{
+  "title": "台南美食大富翁",
+  "categories": ["麵食", "湯品", "米食", "炸物", "小吃", "甜點"],
+  "shops": [
+    {
+      "id": "duxiaoyue",
+      "name": "度小月擔仔麵",
+      "category": "麵食",
+      "area": "中正商圈",
+      "intro": "府城代表性擔仔麵。小碗油麵淋上鮮甜湯頭，再配上蝦仁與肉燥，是許多人認識台南的第一口。",
+      "specialty": "擔仔麵、蝦仁肉圓",
+      "price": "約 70–150 元",
+      "on_board": true
+    },
+    {
+      "id": "atang",
+      "name": "阿堂鹹粥",
+      "category": "湯品",
+      "area": "保安路",
+      "intro": "以鮮蚵鹹粥聞名，粥身綿密、海鮮甜味明顯。早起排隊是許多在地人的日常。",
+      "specialty": "鮮蚵鹹粥、魚粥",
+      "price": "約 80–140 元",
+      "on_board": true
+    },
+    {
+      "id": "zhou",
+      "name": "周氏蝦捲",
+      "category": "炸物",
+      "area": "國華街",
+      "intro": "外皮酥、裡頭滿滿蝦仁與蔬餡。剛起鍋時最對味，常與魚羹、米血一起點。",
+      "specialty": "蝦捲、魚羹",
+      "price": "約 50–100 元",
+      "on_board": true
+    },
+    {
+      "id": "wenzhang",
+      "name": "文章牛肉湯",
+      "category": "湯品",
+      "area": "府前路一帶",
+      "intro": "清爽牛肉湯配上現切溫體牛肉，早餐時段尤其熱鬧。湯頭乾淨，是府城牛肉湯的經典之一。",
+      "specialty": "牛肉湯、溫體牛肉",
+      "price": "約 130–250 元",
+      "on_board": true
+    },
+    {
+      "id": "qiujia",
+      "name": "邱家小卷米粉",
+      "category": "麵食",
+      "area": "國華街、保安路附近",
+      "intro": "小卷煎得乾香，米粉吸飽海鮮湯。想一次吃到麵線與米粉口感，可以留意店家當日供應。",
+      "specialty": "小卷米粉、小卷麵線",
+      "price": "約 90–160 元",
+      "on_board": true
+    },
+    {
+      "id": "fusheng",
+      "name": "富盛號碗粿",
+      "category": "米食",
+      "area": "國華街",
+      "intro": "碗粿米漿蒸得軟嫩，淋上醬汁與蒜泥後鹹香平衡。一口接著一口，很適合邊走邊吃。",
+      "specialty": "碗粿",
+      "price": "約 40–70 元",
+      "on_board": true
+    },
+    {
+      "id": "aming",
+      "name": "阿明豬心冬粉",
+      "category": "麵食",
+      "area": "保安路",
+      "intro": "冬粉搭配豬心、豬肝等內臟，湯頭濃郁。第一次品嚐可以先從冬粉與湯開始。",
+      "specialty": "豬心冬粉、綜合湯",
+      "price": "約 90–180 元",
+      "on_board": true
+    },
+    {
+      "id": "yiwei",
+      "name": "一味品碗粿",
+      "category": "米食",
+      "area": "海安路",
+      "intro": "海安路常見的碗粿選擇，醬汁、蒜泥與辣油可以依口味調整。",
+      "specialty": "碗粿、米糕",
+      "price": "約 40–80 元",
+      "on_board": true
+    },
+    {
+      "id": "linfish",
+      "name": "林家魚皮",
+      "category": "小吃",
+      "area": "國華街",
+      "intro": "魚皮口感滑脆，搭配蒜蓉與醬汁，是國華街很有記憶點的涼食小吃。",
+      "specialty": "魚皮、綜合涼菜",
+      "price": "約 40–90 元",
+      "on_board": true
+    },
+    {
+      "id": "jipin",
+      "name": "集品蝦仁飯",
+      "category": "米食",
+      "area": "中正路一帶",
+      "intro": "蝦仁炒得鮮甜，蓋在熱騰騰的白飯上。簡單，但很能代表府城小吃的滋味。",
+      "specialty": "蝦仁飯、蝦仁湯",
+      "price": "約 70–130 元",
+      "on_board": true
+    },
+    {
+      "id": "asong",
+      "name": "阿松割包",
+      "category": "小吃",
+      "area": "保安路附近",
+      "intro": "刈包麵皮鬆軟，夾上肉燥、酸菜與花生粉，甜鹹交錯。",
+      "specialty": "刈包、四神湯",
+      "price": "約 50–100 元",
+      "on_board": true
+    },
+    {
+      "id": "xiuan",
+      "name": "修安扁擔麵",
+      "category": "麵食",
+      "area": "國華街附近",
+      "intro": "扁擔麵的麵條有嚼勁，配上青菜與湯頭，是在地人常回訪的一碗。",
+      "specialty": "扁擔麵、湯餃",
+      "price": "約 60–120 元",
+      "on_board": true
+    },
+    {
+      "id": "liande",
+      "name": "連得堂煎餅",
+      "category": "甜點",
+      "area": "中正路",
+      "intro": "古早味煎餅外皮薄脆，內餡甜香。適合當巡禮中途的甜點休息。",
+      "specialty": "煎餅",
+      "price": "約 40–90 元",
+      "on_board": true
+    },
+    {
+      "id": "acun",
+      "name": "阿村牛肉湯",
+      "category": "湯品",
+      "area": "長榮路、牛肉湯聚集區",
+      "intro": "另一家常被提起的牛肉湯。湯色清、牛肉軟，適合和文章牛肉湯比較看看自己的喜好。",
+      "specialty": "牛肉湯、牛肉爐",
+      "price": "約 130–250 元",
+      "on_board": true
+    },
+    {
+      "id": "coffin",
+      "name": "棺材板",
+      "category": "炸物",
+      "area": "赤崁樓、中正商圈",
+      "intro": "厚吐司挖空、炸得酥脆，再填入奶香濃湯料。是台南很有故事的創意小吃。",
+      "specialty": "棺材板",
+      "price": "約 60–120 元",
+      "on_board": true
+    },
+    {
+      "id": "wumiao",
+      "name": "武廟肉圓",
+      "category": "米食",
+      "area": "祀典武廟附近",
+      "intro": "肉圓皮晶瑩，餡料有肉與筍。這家不在棋盤上，只會出現在模擬推薦裡。",
+      "specialty": "肉圓",
+      "price": "約 40–80 元",
+      "on_board": false
+    },
+    {
+      "id": "yetofu",
+      "name": "葉氏豆花",
+      "category": "甜點",
+      "area": "國華街附近",
+      "intro": "豆花口感細緻，糖水與配料可以自己選。此店不在棋盤上，供模擬推薦使用。",
+      "specialty": "豆花",
+      "price": "約 40–80 元",
+      "on_board": false
+    },
+    {
+      "id": "anpingtofu",
+      "name": "安平豆花",
+      "category": "甜點",
+      "area": "安平",
+      "intro": "逛安平時常見的豆花選擇，清涼解膩。此店不在棋盤上，供模擬推薦使用。",
+      "specialty": "豆花、仙草",
+      "price": "約 35–70 元",
+      "on_board": false
+    }
+  ],
+  "cells": [
+    {"index": 0, "type": "start", "name": "赤崁樓起點", "board_name": "赤崁樓", "shop_id": null},
+    {"index": 1, "type": "food", "name": "度小月擔仔麵", "board_name": "度小月", "shop_id": "duxiaoyue"},
+    {"index": 2, "type": "food", "name": "阿堂鹹粥", "board_name": "阿堂鹹粥", "shop_id": "atang"},
+    {"index": 3, "type": "quest", "name": "美食任務", "board_name": "美食任務", "shop_id": null},
+    {"index": 4, "type": "food", "name": "周氏蝦捲", "board_name": "周氏蝦捲", "shop_id": "zhou"},
+    {"index": 5, "type": "chance", "name": "機會", "board_name": "機會", "shop_id": null},
+    {"index": 6, "type": "food", "name": "文章牛肉湯", "board_name": "文章牛肉", "shop_id": "wenzhang"},
+    {"index": 7, "type": "food", "name": "邱家小卷米粉", "board_name": "小卷米粉", "shop_id": "qiujia"},
+    {"index": 8, "type": "rest", "name": "海安歇腳", "board_name": "海安歇腳", "shop_id": null},
+    {"index": 9, "type": "food", "name": "富盛號碗粿", "board_name": "富盛號", "shop_id": "fusheng"},
+    {"index": 10, "type": "food", "name": "阿明豬心冬粉", "board_name": "豬心冬粉", "shop_id": "aming"},
+    {"index": 11, "type": "quest", "name": "美食任務", "board_name": "美食任務", "shop_id": null},
+    {"index": 12, "type": "food", "name": "一味品碗粿", "board_name": "一味品", "shop_id": "yiwei"},
+    {"index": 13, "type": "chance", "name": "機會", "board_name": "機會", "shop_id": null},
+    {"index": 14, "type": "food", "name": "林家魚皮", "board_name": "林家魚皮", "shop_id": "linfish"},
+    {"index": 15, "type": "food", "name": "集品蝦仁飯", "board_name": "蝦仁飯", "shop_id": "jipin"},
+    {"index": 16, "type": "quest", "name": "美食任務", "board_name": "美食任務", "shop_id": null},
+    {"index": 17, "type": "food", "name": "阿松割包", "board_name": "阿松割包", "shop_id": "asong"},
+    {"index": 18, "type": "food", "name": "修安扁擔麵", "board_name": "扁擔麵", "shop_id": "xiuan"},
+    {"index": 19, "type": "rest", "name": "孔廟歇腳", "board_name": "孔廟歇腳", "shop_id": null},
+    {"index": 20, "type": "food", "name": "連得堂煎餅", "board_name": "連得堂", "shop_id": "liande"},
+    {"index": 21, "type": "chance", "name": "機會", "board_name": "機會", "shop_id": null},
+    {"index": 22, "type": "food", "name": "阿村牛肉湯", "board_name": "阿村牛肉", "shop_id": "acun"},
+    {"index": 23, "type": "food", "name": "棺材板", "board_name": "棺材板", "shop_id": "coffin"}
+  ],
+  "quests": [
+    {
+      "id": "thanks",
+      "title": "向老闆說聲好吃",
+      "desc": "想像你認真吃完，並向攤販說一聲謝謝。",
+      "points": 10,
+      "require": null
+    },
+    {
+      "id": "walk",
+      "title": "漫步中正商圈",
+      "desc": "在起點附近放慢腳步，把這趟巡禮記在心裡。",
+      "points": 12,
+      "require": null
+    },
+    {
+      "id": "noodle",
+      "title": "麵食初體驗",
+      "desc": "護照裡至少要有 1 家麵食。",
+      "points": 20,
+      "require": {"type": "category", "category": "麵食", "count": 1}
+    },
+    {
+      "id": "soup",
+      "title": "湯品雙饗",
+      "desc": "收藏至少 2 家湯品。",
+      "points": 25,
+      "require": {"type": "category", "category": "湯品", "count": 2}
+    },
+    {
+      "id": "rice",
+      "title": "米食收藏家",
+      "desc": "收藏至少 2 家米食。",
+      "points": 22,
+      "require": {"type": "category", "category": "米食", "count": 2}
+    },
+    {
+      "id": "three",
+      "title": "小吃巡禮",
+      "desc": "護照累積至少 3 道美食。",
+      "points": 30,
+      "require": {"type": "count", "count": 3}
+    },
+    {
+      "id": "sweet",
+      "title": "來點甜頭",
+      "desc": "收藏甜點「連得堂煎餅」。",
+      "points": 18,
+      "require": {"type": "shop", "shop_id": "liande"}
+    },
+    {
+      "id": "fried",
+      "title": "酥脆任務",
+      "desc": "收藏至少 1 家炸物。",
+      "points": 16,
+      "require": {"type": "category", "category": "炸物", "count": 1}
+    }
+  ],
+  "chances": [
+    {"id": "tea", "text": "店家請你喝一杯古早味紅茶。", "points": 12},
+    {"id": "rain", "text": "突然下雨，你躲進騎樓，順手休息。", "points": 6},
+    {"id": "alley", "text": "轉進人較少的巷子，發現順路的小吃氣味。", "points": 8},
+    {"id": "map", "text": "在地朋友畫了一張美食地圖給你。", "points": 15},
+    {"id": "full", "text": "點太多重複的小菜，口袋稍微縮水。", "points": -6},
+    {"id": "queue", "text": "排隊排到腿軟，點數小扣一點。", "points": -4},
+    {"id": "forward", "text": "在地朋友帶路，再前進 2 格。", "move": 2},
+    {"id": "back", "text": "走神轉錯彎，退回 1 格。", "move": -1},
+    {"id": "rest_next", "text": "明天想睡飽一點，下一回合暫停行動。", "skip": true, "points": 3}
+  ]
+}
